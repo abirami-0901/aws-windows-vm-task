@@ -1,0 +1,10 @@
+# AWS Windows VM Task
+
+## Task Completed
+- Created Windows EC2 instance in AWS
+- Connected using RDP
+- Opened CMD in Windows VM
+- Executed systeminfo command
+
+## Screenshots
+Screenshots are available inside screenshots folder.
